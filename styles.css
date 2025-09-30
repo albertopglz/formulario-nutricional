@@ -1,0 +1,118 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background: #f0f4f8;
+}
+
+.titulo {
+  text-align: center;
+  margin: 30px 0 20px;
+  color: #034078;
+  font-size: 28px;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+form {
+  max-width: 400px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+form:hover {
+  transform: translateY(-3px);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #034078;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  background: #034078;
+  color: #fff;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #022f54;
+  transform: scale(1.03);
+}
+
+#resultado {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+#resultado h3, #resultado h4 {
+  margin-top: 0;
+  color: #034078;
+  text-align: center;
+}
+
+#resultado p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: #f1faff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Colores según IMC */
+li.bajo-peso { background: #cce5ff; }
+li.normal { background: #d4edda; }
+li.sobrepeso { background: #fff3cd; }
+li.obesidad { background: #f8d7da; }
+
+/* Botón exportar */
+#exportarHistorial {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#exportarHistorial:hover {
+  background: #1b5e20;
+  transform: scale(1.05);
+}
